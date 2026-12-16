@@ -1,6 +1,6 @@
 import runEngine from '../index.js'
 
-const description = 'тут тебе надо посщитать числа'
+const description = 'What is the result of the expression?'
 
 const getRandomNumber = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min
 
